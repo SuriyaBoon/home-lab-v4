@@ -45,6 +45,10 @@ When auditing multiple computers, each report is saved as a separate file — e.
 
 ---
 
+![Progress](screenshots/Progress.png)
+
+
+
 ## What It Audits
 
 ### 1. 🔥 Firewall
@@ -192,6 +196,9 @@ During execution, color-coded log messages are printed to the console:
 A summary of the final score and all detected issues is printed at the end.
 
 ---
+
+
+![Result](screenshots/Result.png)
 
 ## Architecture
 
